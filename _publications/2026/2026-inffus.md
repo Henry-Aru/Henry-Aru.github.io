@@ -1,6 +1,6 @@
 ---
 title:          "HiFI-Derm: Hierarchy-Informed Clinical Finding Interpretation for Fine-Grained Multi-View Skin Disease Diagnosis"
-date:           2026-012-14 00:01:00 +0800
+date:           2026-12-14 00:01:00 +0800
 selected:       true
 pub:            "Information Fusion"
 pub_date:       "2026"
